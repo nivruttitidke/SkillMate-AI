@@ -20,7 +20,7 @@ export const startInterview = async (req, res) => {
     const response = await axios.post(
       "https://api.groq.com/openai/v1/chat/completions",
       {
-        model: "llama-3.1-8b-instant",
+        model: "openai/gpt-oss-20b",
         temperature: 0.2,
         messages: [{ role: "user", content: prompt }],
       },
